@@ -2,6 +2,7 @@
 
 use Illuminate\Support\Facades\Route;
 use Livewire\Volt\Volt;
+use App\Http\Controllers\Purchase\PurchaseController;
 
 Route::get('/', function () {
     return view('welcome');
@@ -18,5 +19,8 @@ Route::middleware(['auth'])->group(function () {
     Volt::route('settings/password', 'settings.password')->name('settings.password');
     Volt::route('settings/appearance', 'settings.appearance')->name('settings.appearance');
 });
+
+// Purchase routes
+Route::get('/purchases', [PurchaseController::class, 'index'])->name('purchases.index');
 
 require __DIR__.'/auth.php';

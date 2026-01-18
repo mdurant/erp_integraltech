@@ -18,6 +18,7 @@ use Database\Seeders\BusinessunitsSeeder;
 use Database\Seeders\CustomerProvidersSeeder;
 use Database\Seeders\UsersSeeder;
 use Database\Seeders\CompaniesSeeder;
+use Database\Seeders\PurchaseTypeSeeder;
 
 class DatabaseSeeder extends Seeder
 {
@@ -41,6 +42,7 @@ class DatabaseSeeder extends Seeder
             CustomerProvidersSeeder::class,
             UsersSeeder::class,
             CompaniesSeeder::class,
+            PurchaseTypeSeeder::class,
             // Add other seeders here
         ]);
     }
